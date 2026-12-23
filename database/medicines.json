@@ -1,0 +1,895 @@
+{
+  "meta": {
+    "name": "MEDAWARE sample medicine database",
+    "version": "1.0-demo",
+    "generated": "2026-09-30",
+    "status": "SAMPLE/DEMO DATA. Written from general public medication information. Not clinically reviewed and not verified against a live drug database.",
+    "coverage": "10 medicines, 7 interaction pairs"
+  },
+  "severity_levels": {
+    "none": {
+      "label": "None recorded",
+      "n": 0,
+      "desc": "No interaction found in the demo dataset. This is not a guarantee that the combination is safe."
+    },
+    "minor": {
+      "label": "Minor",
+      "n": 1,
+      "desc": "Limited significance for most people. Awareness or monitoring may be enough."
+    },
+    "moderate": {
+      "label": "Moderate",
+      "n": 2,
+      "desc": "May need monitoring, a change in timing or dose, or an alternative. Check with a pharmacist or doctor."
+    },
+    "major": {
+      "label": "Major",
+      "n": 3,
+      "desc": "Can cause serious harm. Usually avoided, or combined only under close medical supervision."
+    }
+  },
+  "medicines": [
+    {
+      "id": "ibuprofen",
+      "name": "Ibuprofen",
+      "aliases": [
+        "ibuprofen",
+        "advil",
+        "motrin",
+        "brufen",
+        "nurofen"
+      ],
+      "cls": "NSAID (nonsteroidal anti-inflammatory drug)",
+      "use": "Used to relieve mild to moderate pain, reduce fever and ease inflammation, for example headache, dental pain, period pain, and muscle or joint pain.",
+      "common": [
+        "Stomach upset, heartburn or indigestion",
+        "Nausea",
+        "Diarrhoea or constipation",
+        "Headache or dizziness"
+      ],
+      "serious": [
+        "Black, tarry stools or vomiting blood (possible stomach bleeding)",
+        "Chest pain, shortness of breath, or weakness on one side of the body or slurred speech",
+        "Swelling of the face, lips or throat, or a severe skin rash",
+        "Much less urine than usual, or new swelling in the legs or ankles",
+        "Yellowing of the skin or eyes"
+      ],
+      "precautions": [
+        "Take with food or milk to reduce stomach irritation",
+        "Use the lowest effective dose for the shortest time",
+        "Do not combine with other NSAIDs such as aspirin unless advised",
+        "Take extra care with a history of stomach ulcers, asthma, kidney disease, heart disease or high blood pressure",
+        "Ask a doctor before use during pregnancy"
+      ],
+      "warnings": [
+        "NSAIDs carry a label warning about increased risk of heart attack and stroke, and of serious stomach or intestinal bleeding.",
+        "Alcohol can increase the risk of stomach bleeding."
+      ],
+      "seek": [
+        "Signs of bleeding (black stools, vomiting blood)",
+        "Chest pain, trouble breathing, or stroke symptoms",
+        "Swelling of the face or throat, or a severe rash",
+        "Symptoms that persist or worsen despite treatment"
+      ],
+      "interactions": [
+        {
+          "with": "Warfarin and other blood thinners",
+          "keys": [
+            "warfarin",
+            "blood thinner",
+            "anticoagulant"
+          ],
+          "severity": "major",
+          "note": "Raises the risk of serious bleeding."
+        },
+        {
+          "with": "Aspirin and other NSAIDs",
+          "keys": [
+            "aspirin",
+            "nsaid",
+            "naproxen"
+          ],
+          "severity": "moderate",
+          "note": "Adds to stomach irritation and bleeding risk."
+        },
+        {
+          "with": "ACE inhibitors such as lisinopril",
+          "keys": [
+            "lisinopril",
+            "ace inhibitor"
+          ],
+          "severity": "moderate",
+          "note": "May weaken blood pressure control and strain the kidneys."
+        },
+        {
+          "with": "Alcohol",
+          "keys": [
+            "alcohol",
+            "drink",
+            "wine",
+            "beer"
+          ],
+          "severity": "moderate",
+          "note": "Increases the chance of stomach irritation and bleeding."
+        }
+      ]
+    },
+    {
+      "id": "paracetamol",
+      "name": "Paracetamol (Acetaminophen)",
+      "aliases": [
+        "paracetamol",
+        "acetaminophen",
+        "tylenol",
+        "panadol",
+        "calpol"
+      ],
+      "cls": "Analgesic and antipyretic (pain and fever reliever)",
+      "use": "Used to relieve mild to moderate pain and to reduce fever, for example headache, toothache, and cold or flu symptoms.",
+      "common": [
+        "Usually well tolerated at the recommended dose",
+        "Occasionally nausea or a mild skin rash"
+      ],
+      "serious": [
+        "Liver damage from taking too much (nausea, vomiting, loss of appetite, stomach pain, yellowing of the skin or eyes)",
+        "Severe skin reactions such as blistering or peeling skin (rare)",
+        "Signs of a severe allergic reaction such as swelling of the face or throat"
+      ],
+      "precautions": [
+        "Never exceed the maximum daily dose on the label or the one your pharmacist gave you",
+        "Check other products (cold and flu remedies, combination painkillers) so you don't double up on paracetamol",
+        "Take extra care with liver disease or regular heavy alcohol use",
+        "Ask a pharmacist about the right product and dose for children"
+      ],
+      "warnings": [
+        "An overdose can cause severe liver damage, and symptoms may not appear for a day or more. Seek help even if you feel well."
+      ],
+      "seek": [
+        "You may have taken more than the recommended amount, even if you feel fine",
+        "Yellowing of the skin or eyes, or dark urine",
+        "Blistering or peeling rash",
+        "Fever that lasts more than a few days"
+      ],
+      "interactions": [
+        {
+          "with": "Warfarin",
+          "keys": [
+            "warfarin",
+            "blood thinner",
+            "anticoagulant"
+          ],
+          "severity": "moderate",
+          "note": "Regular higher-dose use may raise INR and bleeding risk."
+        },
+        {
+          "with": "Other paracetamol-containing products",
+          "keys": [
+            "cold and flu",
+            "cold",
+            "flu",
+            "combination",
+            "paracetamol",
+            "acetaminophen"
+          ],
+          "severity": "major",
+          "note": "Duplicate use can lead to an accidental overdose."
+        },
+        {
+          "with": "Alcohol",
+          "keys": [
+            "alcohol",
+            "drink",
+            "wine",
+            "beer"
+          ],
+          "severity": "moderate",
+          "note": "Regular heavy drinking increases the risk of liver harm."
+        }
+      ]
+    },
+    {
+      "id": "aspirin",
+      "name": "Aspirin",
+      "aliases": [
+        "aspirin",
+        "acetylsalicylic acid",
+        "ecotrin"
+      ],
+      "cls": "NSAID and antiplatelet (salicylate)",
+      "use": "Used at pain-relief doses for pain, fever and inflammation. Low-dose aspirin is sometimes prescribed or recommended by a doctor to reduce the risk of blood clots, heart attack and stroke.",
+      "common": [
+        "Stomach upset or heartburn",
+        "Nausea",
+        "Easier bruising"
+      ],
+      "serious": [
+        "Black, tarry stools or vomiting blood (possible stomach bleeding)",
+        "Wheezing, swelling of the face or throat, or a severe rash (allergic reaction)",
+        "Ringing in the ears, especially at higher doses",
+        "Sudden severe headache or weakness (possible bleeding in the brain, rare)"
+      ],
+      "precautions": [
+        "Do not give to children or teenagers with a viral illness because of the risk of Reye's syndrome, unless a doctor says so",
+        "Take with food to reduce stomach irritation",
+        "Do not start daily low-dose aspirin without medical advice",
+        "Tell your surgeon or dentist before procedures",
+        "Take extra care with ulcers, bleeding disorders or asthma"
+      ],
+      "warnings": [
+        "Aspirin increases the risk of bleeding.",
+        "Reye's syndrome is a rare but serious condition linked to aspirin use in young people with viral illness."
+      ],
+      "seek": [
+        "Signs of bleeding (black stools, vomiting blood, severe headache)",
+        "Swelling of the face or throat, or trouble breathing",
+        "Ringing in the ears or confusion"
+      ],
+      "interactions": [
+        {
+          "with": "Warfarin and other blood thinners",
+          "keys": [
+            "warfarin",
+            "blood thinner",
+            "anticoagulant"
+          ],
+          "severity": "major",
+          "note": "Adds to bleeding risk."
+        },
+        {
+          "with": "Ibuprofen and other NSAIDs",
+          "keys": [
+            "ibuprofen",
+            "nsaid",
+            "naproxen"
+          ],
+          "severity": "moderate",
+          "note": "Adds to stomach irritation and bleeding risk. Ibuprofen may also interfere with low-dose aspirin's heart-protective effect."
+        },
+        {
+          "with": "ACE inhibitors such as lisinopril",
+          "keys": [
+            "lisinopril",
+            "ace inhibitor"
+          ],
+          "severity": "moderate",
+          "note": "Higher aspirin doses may reduce the effect of the ACE inhibitor and affect the kidneys."
+        },
+        {
+          "with": "Alcohol",
+          "keys": [
+            "alcohol",
+            "drink",
+            "wine",
+            "beer"
+          ],
+          "severity": "moderate",
+          "note": "Increases the risk of stomach bleeding."
+        }
+      ]
+    },
+    {
+      "id": "metformin",
+      "name": "Metformin",
+      "aliases": [
+        "metformin",
+        "glucophage"
+      ],
+      "cls": "Biguanide (antidiabetic medicine)",
+      "use": "Used to help control blood sugar in people with type 2 diabetes.",
+      "common": [
+        "Nausea or an upset stomach",
+        "Diarrhoea, gas or stomach discomfort",
+        "Metallic taste",
+        "Reduced appetite"
+      ],
+      "serious": [
+        "Lactic acidosis (rare): unusual muscle pain, fast breathing, unusual sleepiness, stomach pain with vomiting, feeling cold or dizzy",
+        "Numbness, tingling or unusual tiredness with long-term use (possible vitamin B12 deficiency)",
+        "Signs of a severe allergic reaction"
+      ],
+      "precautions": [
+        "Taking it with meals often eases stomach effects, which usually improve over time",
+        "Your kidney function should be checked regularly",
+        "Tell your doctor before scans that use contrast dye, or before surgery",
+        "Limit alcohol",
+        "Do not stop or change your dose without advice"
+      ],
+      "warnings": [
+        "The label carries a warning about lactic acidosis. Kidney problems, heavy alcohol use, liver disease and heart failure raise the risk.",
+        "On its own it rarely causes low blood sugar, but the risk rises when combined with insulin or some other diabetes medicines."
+      ],
+      "seek": [
+        "Unusual muscle pain, fast breathing, or severe drowsiness",
+        "Persistent vomiting or severe stomach pain",
+        "Signs of very low or very high blood sugar that you can't correct"
+      ],
+      "interactions": [
+        {
+          "with": "Alcohol",
+          "keys": [
+            "alcohol",
+            "drink",
+            "wine",
+            "beer"
+          ],
+          "severity": "moderate",
+          "note": "Heavy drinking raises the risk of lactic acidosis."
+        },
+        {
+          "with": "Iodinated contrast dye (used in some scans)",
+          "keys": [
+            "contrast",
+            "dye",
+            "scan"
+          ],
+          "severity": "moderate",
+          "note": "Metformin is sometimes paused around these scans. Your care team will advise."
+        },
+        {
+          "with": "Insulin and some other diabetes medicines",
+          "keys": [
+            "insulin",
+            "sulfonylurea"
+          ],
+          "severity": "moderate",
+          "note": "Can increase the risk of low blood sugar."
+        }
+      ]
+    },
+    {
+      "id": "amoxicillin",
+      "name": "Amoxicillin",
+      "aliases": [
+        "amoxicillin",
+        "amoxil",
+        "amoxycillin"
+      ],
+      "cls": "Penicillin-type antibiotic",
+      "use": "Used to treat certain bacterial infections, such as ear, throat, sinus, chest, urinary tract and skin infections. It does not work on viruses such as colds and flu.",
+      "common": [
+        "Diarrhoea",
+        "Nausea or vomiting",
+        "Mild skin rash",
+        "Oral thrush"
+      ],
+      "serious": [
+        "Severe allergic reaction: swelling of the face or throat, trouble breathing, widespread rash or hives",
+        "Severe or bloody watery diarrhoea, which can happen during or after antibiotics",
+        "Blistering or peeling skin",
+        "Yellowing of the skin or eyes (rare)"
+      ],
+      "precautions": [
+        "Tell your prescriber if you have ever reacted to penicillin or a similar antibiotic",
+        "Take it exactly as prescribed and finish the course unless told otherwise",
+        "Do not use leftover antibiotics or share them",
+        "Tell your doctor about kidney problems"
+      ],
+      "warnings": [
+        "People allergic to penicillins can have serious reactions.",
+        "Antibiotics only help with bacterial infections."
+      ],
+      "seek": [
+        "Trouble breathing or swelling of the face or throat",
+        "Severe, persistent or bloody diarrhoea",
+        "Blistering rash",
+        "No improvement after a few days of treatment"
+      ],
+      "interactions": [
+        {
+          "with": "Warfarin",
+          "keys": [
+            "warfarin",
+            "blood thinner",
+            "anticoagulant"
+          ],
+          "severity": "moderate",
+          "note": "May increase warfarin's effect. Extra INR monitoring is often arranged."
+        },
+        {
+          "with": "Methotrexate",
+          "keys": [
+            "methotrexate"
+          ],
+          "severity": "moderate",
+          "note": "Penicillins may raise methotrexate levels. Your doctor should be told."
+        }
+      ]
+    },
+    {
+      "id": "warfarin",
+      "name": "Warfarin",
+      "aliases": [
+        "warfarin",
+        "coumadin",
+        "jantoven"
+      ],
+      "cls": "Anticoagulant (blood thinner)",
+      "use": "Used to prevent and treat harmful blood clots, for example in deep vein thrombosis, pulmonary embolism, some heart rhythm problems and mechanical heart valves.",
+      "common": [
+        "Easier bruising",
+        "Minor bleeding such as nosebleeds or bleeding gums",
+        "Bleeding from small cuts that takes longer to stop"
+      ],
+      "serious": [
+        "Blood in the urine, black or bloody stools, or vomiting blood",
+        "Severe headache, dizziness or confusion (possible bleeding in the brain)",
+        "Coughing up blood, or unusually heavy menstrual bleeding",
+        "Painful purple or dark areas on the skin or toes (rare)"
+      ],
+      "precautions": [
+        "Have regular INR blood tests as arranged",
+        "Keep your intake of vitamin K foods, such as leafy greens, fairly consistent",
+        "Tell every doctor, dentist and pharmacist that you take warfarin",
+        "Check before starting any new medicine, supplement or herbal product",
+        "Take care to avoid falls and injuries, and limit alcohol",
+        "Warfarin can harm an unborn baby, so tell your doctor if you may become pregnant"
+      ],
+      "warnings": [
+        "Warfarin can cause major or fatal bleeding. The label carries a bleeding-risk warning.",
+        "Many medicines, foods and supplements change its effect."
+      ],
+      "seek": [
+        "Any serious bleeding, or bleeding that won't stop",
+        "A head injury or a hard fall, even if you feel fine",
+        "Severe headache or sudden weakness",
+        "Black or bloody stools, or blood in the urine"
+      ],
+      "interactions": [
+        {
+          "with": "Ibuprofen and other NSAIDs",
+          "keys": [
+            "ibuprofen",
+            "nsaid",
+            "naproxen"
+          ],
+          "severity": "major",
+          "note": "Raises the risk of serious bleeding."
+        },
+        {
+          "with": "Aspirin",
+          "keys": [
+            "aspirin"
+          ],
+          "severity": "major",
+          "note": "Adds to bleeding risk. Sometimes prescribed together under close supervision."
+        },
+        {
+          "with": "Paracetamol (regular use)",
+          "keys": [
+            "paracetamol",
+            "acetaminophen"
+          ],
+          "severity": "moderate",
+          "note": "Regular higher-dose use may raise INR."
+        },
+        {
+          "with": "Amoxicillin and some other antibiotics",
+          "keys": [
+            "amoxicillin",
+            "antibiotic"
+          ],
+          "severity": "moderate",
+          "note": "May raise INR."
+        },
+        {
+          "with": "Vitamin K-rich foods",
+          "keys": [
+            "vitamin k",
+            "spinach",
+            "kale",
+            "leafy",
+            "greens"
+          ],
+          "severity": "moderate",
+          "note": "Big changes in intake can alter warfarin's effect. Keep intake steady."
+        },
+        {
+          "with": "St John's wort",
+          "keys": [
+            "st john",
+            "st. john",
+            "john's wort"
+          ],
+          "severity": "major",
+          "note": "Can reduce warfarin's effect. Ask before using herbal products."
+        },
+        {
+          "with": "Alcohol",
+          "keys": [
+            "alcohol",
+            "drink",
+            "wine",
+            "beer"
+          ],
+          "severity": "moderate",
+          "note": "Heavy or binge drinking can affect INR and bleeding risk."
+        }
+      ]
+    },
+    {
+      "id": "atorvastatin",
+      "name": "Atorvastatin",
+      "aliases": [
+        "atorvastatin",
+        "lipitor"
+      ],
+      "cls": "Statin (cholesterol-lowering medicine)",
+      "use": "Used to lower LDL (\"bad\") cholesterol and to reduce the risk of heart attack and stroke in people at risk.",
+      "common": [
+        "Muscle aches",
+        "Headache",
+        "Nausea, diarrhoea or constipation",
+        "Joint pain",
+        "Small rises in liver enzymes on blood tests"
+      ],
+      "serious": [
+        "Severe muscle pain, weakness or dark urine (possible muscle breakdown)",
+        "Yellowing of the skin or eyes, dark urine or upper stomach pain (possible liver problems)",
+        "Signs of a severe allergic reaction"
+      ],
+      "precautions": [
+        "Report unexplained muscle pain or weakness",
+        "Your doctor may check liver tests and cholesterol levels",
+        "Avoid large amounts of grapefruit juice",
+        "Tell your doctor if you are pregnant, planning pregnancy or breastfeeding",
+        "Do not stop without speaking to your doctor"
+      ],
+      "warnings": [
+        "Statins can raise blood sugar slightly in some people.",
+        "Muscle breakdown is rare but serious."
+      ],
+      "seek": [
+        "Severe muscle pain or weakness, especially with fever or dark urine",
+        "Yellowing of the skin or eyes",
+        "Swelling of the face or throat"
+      ],
+      "interactions": [
+        {
+          "with": "Large amounts of grapefruit juice",
+          "keys": [
+            "grapefruit"
+          ],
+          "severity": "moderate",
+          "note": "Can raise atorvastatin levels and the risk of side effects."
+        },
+        {
+          "with": "Some antibiotics such as clarithromycin and erythromycin",
+          "keys": [
+            "clarithromycin",
+            "erythromycin",
+            "antibiotic"
+          ],
+          "severity": "moderate",
+          "note": "Can raise atorvastatin levels. Your prescriber should be told."
+        },
+        {
+          "with": "Fibrates such as gemfibrozil",
+          "keys": [
+            "fibrate",
+            "gemfibrozil"
+          ],
+          "severity": "major",
+          "note": "Raises the risk of muscle problems."
+        }
+      ]
+    },
+    {
+      "id": "omeprazole",
+      "name": "Omeprazole",
+      "aliases": [
+        "omeprazole",
+        "prilosec",
+        "losec"
+      ],
+      "cls": "Proton pump inhibitor (reduces stomach acid)",
+      "use": "Used to treat heartburn, acid reflux (GERD) and stomach ulcers, and as part of treatment for H. pylori infection.",
+      "common": [
+        "Headache",
+        "Nausea",
+        "Diarrhoea or constipation",
+        "Stomach pain or gas"
+      ],
+      "serious": [
+        "Severe, persistent watery diarrhoea (possible C. difficile infection)",
+        "Muscle spasms, irregular heartbeat or seizures (possible low magnesium, mostly with long-term use)",
+        "Signs of a severe allergic reaction or a severe skin rash",
+        "Reduced urine, or swelling (possible kidney problems)"
+      ],
+      "precautions": [
+        "Follow the label for when to take it, usually before a meal",
+        "Use over-the-counter products only for short courses unless a doctor advises otherwise",
+        "Long-term use should be reviewed by a doctor",
+        "Tell your doctor about symptoms that persist"
+      ],
+      "warnings": [
+        "Long-term use has been linked to low magnesium, vitamin B12 deficiency and a higher risk of bone fractures.",
+        "Difficulty swallowing, black stools, persistent vomiting or unintended weight loss need medical assessment rather than self-treatment."
+      ],
+      "seek": [
+        "Black stools or vomiting blood",
+        "Difficulty or pain when swallowing",
+        "Unintended weight loss or persistent vomiting",
+        "Severe or persistent diarrhoea"
+      ],
+      "interactions": [
+        {
+          "with": "Clopidogrel",
+          "keys": [
+            "clopidogrel",
+            "plavix"
+          ],
+          "severity": "major",
+          "note": "Omeprazole may reduce clopidogrel's effect. Combination is generally avoided."
+        },
+        {
+          "with": "Methotrexate (high dose)",
+          "keys": [
+            "methotrexate"
+          ],
+          "severity": "moderate",
+          "note": "May raise methotrexate levels."
+        },
+        {
+          "with": "Ketoconazole and itraconazole",
+          "keys": [
+            "ketoconazole",
+            "itraconazole",
+            "antifungal"
+          ],
+          "severity": "moderate",
+          "note": "Reduced stomach acid can lower how well these are absorbed."
+        }
+      ]
+    },
+    {
+      "id": "lisinopril",
+      "name": "Lisinopril",
+      "aliases": [
+        "lisinopril",
+        "zestril",
+        "prinivil"
+      ],
+      "cls": "ACE inhibitor (blood pressure medicine)",
+      "use": "Used to treat high blood pressure and heart failure, to improve survival after a heart attack, and to protect the kidneys in some people with diabetes.",
+      "common": [
+        "Dry, persistent cough",
+        "Dizziness or light-headedness, especially when standing up",
+        "Headache",
+        "Tiredness"
+      ],
+      "serious": [
+        "Swelling of the face, lips, tongue or throat (angioedema)",
+        "Very high potassium: muscle weakness, irregular heartbeat",
+        "Fainting or very low blood pressure",
+        "Reduced urination or kidney problems",
+        "Yellowing of the skin or eyes"
+      ],
+      "precautions": [
+        "Do not use during pregnancy. Tell your doctor at once if you become pregnant or plan to",
+        "Avoid potassium supplements and salt substitutes unless your doctor advises them",
+        "Stand up slowly and stay hydrated, especially when unwell",
+        "Regular blood pressure and blood tests are usually needed"
+      ],
+      "warnings": [
+        "The label carries a warning that ACE inhibitors can harm an unborn baby.",
+        "Angioedema can be life-threatening."
+      ],
+      "seek": [
+        "Swelling of the face, lips, tongue or throat, or trouble breathing",
+        "Fainting or severe dizziness",
+        "Muscle weakness or an irregular heartbeat",
+        "Much less urine than usual"
+      ],
+      "interactions": [
+        {
+          "with": "Ibuprofen and other NSAIDs",
+          "keys": [
+            "ibuprofen",
+            "nsaid",
+            "naproxen"
+          ],
+          "severity": "moderate",
+          "note": "May weaken blood pressure control and strain the kidneys."
+        },
+        {
+          "with": "Aspirin (higher doses)",
+          "keys": [
+            "aspirin"
+          ],
+          "severity": "moderate",
+          "note": "May reduce the effect of the ACE inhibitor and affect the kidneys."
+        },
+        {
+          "with": "Potassium supplements, salt substitutes and some diuretics",
+          "keys": [
+            "potassium",
+            "salt substitute",
+            "spironolactone"
+          ],
+          "severity": "major",
+          "note": "Can raise potassium to dangerous levels."
+        },
+        {
+          "with": "Lithium",
+          "keys": [
+            "lithium"
+          ],
+          "severity": "major",
+          "note": "Can raise lithium levels."
+        }
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "name": "Cetirizine",
+      "aliases": [
+        "cetirizine",
+        "zyrtec"
+      ],
+      "cls": "Second-generation antihistamine",
+      "use": "Used to relieve allergy symptoms such as hay fever, sneezing, runny nose, itchy eyes and hives.",
+      "common": [
+        "Drowsiness or tiredness",
+        "Dry mouth",
+        "Headache",
+        "Sore throat"
+      ],
+      "serious": [
+        "Signs of a severe allergic reaction such as swelling of the face or throat",
+        "Difficulty passing urine",
+        "Marked agitation or mood changes",
+        "Severe itching after stopping long-term use (rare)"
+      ],
+      "precautions": [
+        "It can cause drowsiness in some people, so take care when driving or using machinery until you know how it affects you",
+        "Avoid alcohol, which can increase drowsiness",
+        "Ask a pharmacist about dosing if you have kidney or liver problems, are older, or for children",
+        "Ask a doctor before use in pregnancy or breastfeeding"
+      ],
+      "warnings": [
+        "Drowsiness can affect driving and safety at work.",
+        "Severe itching has been reported in a small number of people after stopping long-term use."
+      ],
+      "seek": [
+        "Swelling of the face or throat, or trouble breathing",
+        "Difficulty passing urine",
+        "Severe itching that begins after stopping the medicine"
+      ],
+      "interactions": [
+        {
+          "with": "Alcohol",
+          "keys": [
+            "alcohol",
+            "drink",
+            "wine",
+            "beer"
+          ],
+          "severity": "moderate",
+          "note": "Can increase drowsiness."
+        },
+        {
+          "with": "Sedatives and sleeping medicines",
+          "keys": [
+            "sedative",
+            "sleeping",
+            "diazepam",
+            "sleep"
+          ],
+          "severity": "moderate",
+          "note": "May add to drowsiness."
+        }
+      ]
+    }
+  ],
+  "interaction_pairs": [
+    {
+      "a": "ibuprofen",
+      "b": "aspirin",
+      "severity": "moderate",
+      "possible": "Both are NSAID-type pain relievers. Together they add to stomach irritation and bleeding risk, and ibuprofen can interfere with the heart-protective effect of low-dose aspirin.",
+      "effects": [
+        "Higher chance of stomach pain, ulcers or bleeding in the digestive tract",
+        "Possibly reduced protection from low-dose aspirin taken for the heart",
+        "More bruising or bleeding in some people"
+      ],
+      "precautions": [
+        "Don't combine pain relievers without asking a pharmacist or doctor",
+        "If you take low-dose aspirin for heart protection, ask about timing or alternatives before using ibuprofen regularly",
+        "Report black stools or vomiting blood immediately"
+      ]
+    },
+    {
+      "a": "ibuprofen",
+      "b": "warfarin",
+      "severity": "major",
+      "possible": "Ibuprofen can irritate the stomach lining and affect platelets. That adds to warfarin's blood-thinning effect and raises the risk of serious bleeding.",
+      "effects": [
+        "Increased risk of stomach or intestinal bleeding",
+        "Easier bruising, nosebleeds or bleeding gums",
+        "Possible serious bleeding that needs urgent care"
+      ],
+      "precautions": [
+        "Ask your prescriber or pharmacist before using any NSAID while taking warfarin",
+        "Ask which pain reliever is appropriate for you",
+        "Know the signs of bleeding: black or bloody stools, blood in the urine, severe headache"
+      ]
+    },
+    {
+      "a": "aspirin",
+      "b": "warfarin",
+      "severity": "major",
+      "possible": "Both reduce the blood's ability to clot, in different ways. Together they raise the risk of bleeding, although some people are prescribed both on purpose under close supervision.",
+      "effects": [
+        "Increased risk of serious bleeding",
+        "Easier bruising and prolonged bleeding from cuts",
+        "Higher risk of bleeding in the stomach or brain"
+      ],
+      "precautions": [
+        "Never start or stop either medicine without your prescriber's advice",
+        "Keep to your regular INR checks",
+        "Tell every healthcare provider that you take both"
+      ]
+    },
+    {
+      "a": "paracetamol",
+      "b": "warfarin",
+      "severity": "moderate",
+      "possible": "Regular use of paracetamol, especially at higher doses over several days, may raise the INR (a measure of how long blood takes to clot) in people taking warfarin. Occasional use is generally considered lower risk.",
+      "effects": [
+        "Higher INR and increased bleeding risk with regular use",
+        "Easier bruising or minor bleeding"
+      ],
+      "precautions": [
+        "Tell your anticoagulant clinic if you start taking paracetamol regularly",
+        "Stay within the dose on the label",
+        "Report unusual bleeding or bruising"
+      ]
+    },
+    {
+      "a": "amoxicillin",
+      "b": "warfarin",
+      "severity": "moderate",
+      "possible": "Some antibiotics, including amoxicillin, may increase warfarin's effect in some people and raise the INR. The effect varies from person to person.",
+      "effects": [
+        "INR may rise",
+        "Increased bruising or bleeding"
+      ],
+      "precautions": [
+        "Tell your anticoagulant clinic when you are prescribed an antibiotic",
+        "An extra INR check is often arranged",
+        "Report any bleeding, dark stools or unusual bruising"
+      ]
+    },
+    {
+      "a": "ibuprofen",
+      "b": "lisinopril",
+      "severity": "moderate",
+      "possible": "NSAIDs like ibuprofen can reduce the blood-pressure-lowering effect of ACE inhibitors. With dehydration, or in older adults, they may also strain the kidneys and raise potassium.",
+      "effects": [
+        "Blood pressure may be less well controlled",
+        "Higher risk of kidney problems",
+        "Raised potassium levels"
+      ],
+      "precautions": [
+        "Ask a pharmacist before using an NSAID regularly",
+        "Stay hydrated, especially when unwell",
+        "Report reduced urination, swelling or muscle weakness"
+      ]
+    },
+    {
+      "a": "aspirin",
+      "b": "lisinopril",
+      "severity": "moderate",
+      "possible": "Higher (pain-relief) doses of aspirin may reduce the effect of ACE inhibitors and affect kidney function. Low-dose aspirin is generally considered less of a concern, but ask your clinician.",
+      "effects": [
+        "Blood pressure may be less well controlled",
+        "Possible effects on kidney function"
+      ],
+      "precautions": [
+        "Don't start regular aspirin without checking with your prescriber",
+        "Mention all medicines at blood pressure reviews",
+        "Report reduced urination or swelling"
+      ]
+    }
+  ]
+}
